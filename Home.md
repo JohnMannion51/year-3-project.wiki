@@ -38,4 +38,10 @@ Angular is a platform that makes it easy to build applications with the web. Ang
 Node.js is an open source, cross-platform runtime environment for developing server-side and networking applications. Node.js applications are written in JavaScript, and can be run within the Node.js runtime on OS X, Microsoft Windows, and Linux. Node.js also provides a rich library of various JavaScript modules which simplifies the development of web applications using Node.js to a great extent.
 
 ### NPM (Node Package Manager)
-NPM is a package manager for Node.js packages, or modules that hosts thousands of free packages to download and use. The NPM program is installed on your computer when you install Node.js.
+NPM is a package manager for Node.js packages, or modules that hosts thousands of free packages to download and use. The NPM program is installed on your computer when you install Node.js. The packages can be reused over and over again in each application.
+
+### Firebase Database
+Firebase provides a realtime database and backend as a service. The service provides application developers an API that allows application data to be synchronized across clients and on Firebase's cloud. The company provides client libraries 
+that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift and Node.js applications. The database is also accessible through a REST API and bindings for several JavaScript frameworks such as AngularJS, React, Ember.js and Backbone.js. The REST API uses the Server-Sent Events protocol, which is an API for creating HTTP connections for receiving push notifications from a server. Developers using the realtime database can secure their data by using the company's server-side-enforced security rules. Cloud Firestore which is Firebase's next generation of the Realtime Database was released for beta use.
+
+
