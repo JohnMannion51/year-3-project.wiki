@@ -21,7 +21,7 @@ The application will also allow the user to track their position, using longtitu
 * An IDE for coding the application such as [visual studio code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
 * Internet access
 
-## Technology Used and Why
+## Technology Used
 ### Ionic 3
 Ionic is a complete open-source SDK for hybrid mobile app development.
 The original version was released in 2013 and built on top of AngularJS and Apache Cordova. 
@@ -44,4 +44,13 @@ NPM is a package manager for Node.js packages, or modules that hosts thousands o
 Firebase provides a realtime database and backend as a service. The service provides application developers an API that allows application data to be synchronized across clients and on Firebase's cloud. The company provides client libraries 
 that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift and Node.js applications. The database is also accessible through a REST API and bindings for several JavaScript frameworks such as AngularJS, React, Ember.js and Backbone.js. The REST API uses the Server-Sent Events protocol, which is an API for creating HTTP connections for receiving push notifications from a server. Developers using the realtime database can secure their data by using the company's server-side-enforced security rules. Cloud Firestore which is Firebase's next generation of the Realtime Database was released for beta use.
 
+## Running The Application
+### To run on your computer
+1. download or clone the git [repository](https://github.com/JohnMannion51/year-3-project.git)
+2. cd to the project using the command line (C:/Users/UserName/Downloads/year-3-project)
+3. once you are in the project folder run the command ionic lab
+4. the application, once built, will open in the browser of your computer
+### To run on your smart phone
+1. download and install the ionic view app (Android, IOS)
+2. open the app and enter the app id: 3a3d86d2
 
