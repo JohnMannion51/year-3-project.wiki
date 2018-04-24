@@ -34,5 +34,8 @@ Ionic was created by Max Lynch, Ben Sperry, and Adam Bradley of Drifty Co. in 20
 ### Angular
 Angular is a platform that makes it easy to build applications with the web. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop
 
-### Node Js
+### NodeJs
 Node.js is an open source, cross-platform runtime environment for developing server-side and networking applications. Node.js applications are written in JavaScript, and can be run within the Node.js runtime on OS X, Microsoft Windows, and Linux. Node.js also provides a rich library of various JavaScript modules which simplifies the development of web applications using Node.js to a great extent.
+
+### NPM (Node Package Manager)
+NPM is a package manager for Node.js packages, or modules that hosts thousands of free packages to download and use. The NPM program is installed on your computer when you install Node.js.
