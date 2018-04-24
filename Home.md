@@ -19,5 +19,20 @@ The application will also allow the user to track their position, using longtitu
 * Have the latest [Angular](https://angular.io/) installed  
 * A familiarity with the command line on your chosen operating system (e.g. windows, ios, linux)
 * An IDE for coding the application such as [visual studio code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
+* Internet access
 
+## Technology Used and Why
+### Ionic 3
+Ionic is a complete open-source SDK for hybrid mobile app development.
+The original version was released in 2013 and built on top of AngularJS and Apache Cordova. 
+The more recent releases, known as Ionic 3 or simply "Ionic", are built on Angular. 
+Ionic provides tools and services for developing hybrid mobile apps using Web technologies 
+like CSS, HTML5, and Sass. Apps can be built with these Web technologies and then distributed 
+through native app stores to be installed on devices by leveraging Cordova. 
+Ionic was created by Max Lynch, Ben Sperry, and Adam Bradley of Drifty Co. in 2013.
 
+### Angular
+Angular is a platform that makes it easy to build applications with the web. Angular combines declarative templates, dependency injection, end to end tooling, and integrated best practices to solve development challenges. Angular empowers developers to build applications that live on the web, mobile, or the desktop
+
+### Node Js
+Node.js is an open source, cross-platform runtime environment for developing server-side and networking applications. Node.js applications are written in JavaScript, and can be run within the Node.js runtime on OS X, Microsoft Windows, and Linux. Node.js also provides a rich library of various JavaScript modules which simplifies the development of web applications using Node.js to a great extent.
