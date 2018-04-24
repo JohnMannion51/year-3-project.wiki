@@ -11,7 +11,7 @@ We have decided to create a fitness tracker app for our project. The technology 
 * Duration
 * Meal they had 
 
-The application will also allow the user to track their position, using longtitude and latitude coordinates, and also place a marker on a map indicating the users location. 
+The application will also allow the user to track their position, using longitude and latitude coordinates, and also place a marker on a map indicating the users location. 
 
 ## System Requirements
 * To run this application you must [install](https://ionicframework.com/docs/intro/installation/) ionic
@@ -46,11 +46,21 @@ that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift 
 
 ## Running The Application
 ### To run on your computer
-1. download or clone the git [repository](https://github.com/JohnMannion51/year-3-project.git)
-2. cd to the project using the command line (C:/Users/UserName/Downloads/year-3-project)
-3. once you are in the project folder run the command ionic lab
-4. the application, once built, will open in the browser of your computer
+* download or clone the git [repository](https://github.com/JohnMannion51/year-3-project.git)
+* cd to the project using the command line (C:/Users/UserName/Downloads/year-3-project)
+* once you are in the project folder run the command ionic lab
+* the application, once built, will open in the browser of your computer
 ### To run on your smart phone
-1. download and install the ionic view app (Android, IOS)
-2. open the app and enter the app id: 3a3d86d2
+* download and install the ionic view app (Android, IOS)
+* open the app and enter the app id: 3a3d86d2
 
+## Features
+The following features are included in the application
+* Allow multiple users to create accounts
+* Allow the users to securely login to the application
+* Allow each individual user access to their own private information
+* Allow the users to create a diary of activities
+* Allow the users to view previous data entries
+* Allow the users to locate their position using longitude & latitude coordinates
+* Allow the users to add a marker on the map to identify their current location
+* Allow the users to reset their password, via email, if they forget their password
