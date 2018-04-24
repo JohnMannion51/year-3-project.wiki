@@ -14,6 +14,10 @@ We have decided to create a fitness tracker app for our project. The technology 
 The application will also allow the user to track their position, using longtitude and latitude coordinates, and also place a marker on a map indicating the users location. 
 
 ## System Requirements
-To run this application you must [install](https://ionicframework.com/docs/intro/installation/) ionic on your PC or have the ionic view android application which is  available on the play store. The 
+* To run this application you must [install](https://ionicframework.com/docs/intro/installation/) ionic
+* Install the latest version of [Node.js](https://nodejs.org/en/)
+* Have the latest [Angular](https://angular.io/) installed  
+* A familiarity with the command line on your chosen operating system (e.g. windows, ios, linux)
+* An IDE for coding the application such as [visual studio code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
 
 
