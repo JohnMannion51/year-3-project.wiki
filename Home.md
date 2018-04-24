@@ -1,4 +1,4 @@
-### Professional Practices in IT
+# Professional Practices in IT
 ## Year 3 Project Fit-App
 ## John Mannion G00340314                                                                                                  
 ## Ray Mannion G00340315
