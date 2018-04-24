@@ -46,6 +46,7 @@ that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift 
 
 ## Running The Application
 ### To run on your computer
+* you must have ionic installed on your computer
 * download or clone the git [repository](https://github.com/JohnMannion51/year-3-project.git)
 * cd to the project using the command line (C:/Users/UserName/Downloads/year-3-project)
 * once you are in the project folder run the command ionic lab
@@ -64,3 +65,9 @@ The following features are included in the application
 * Allow the users to locate their position using longitude & latitude coordinates
 * Allow the users to add a marker on the map to identify their current location
 * Allow the users to reset their password, via email, if they forget their password
+
+
+
+
+
+
