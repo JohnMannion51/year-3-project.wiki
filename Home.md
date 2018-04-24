@@ -1,8 +1,8 @@
 ### Professional Practices in IT
-## Year 3 Project
-### John Mannion G00340314                                                                                                  
-### Ray Mannion G00340315
-### Project supervisor: Martin Kenirons
+## Year 3 Project Fit-App
+## John Mannion G00340314                                                                                                  
+## Ray Mannion G00340315
+## Project supervisor: Martin Kenirons
 
 ## Introduction
 We have decided to create a fitness tracker app for our project. The technology we choose to use was ionic 3. This is a relatively new method to create progressive web applications [(PWA)](https://ionicframework.com/). This allows applications to be created on your PC and viewed in your web browser in the form of android, ios & windows platforms. The application will allow multiple users to connect to a database [(Firebase)](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE) and create their own account. The user must provide a username (email address) and a password (more than 6 characters). The user will then have access to their own diary where they can log details such as:
@@ -66,7 +66,17 @@ The following features are included in the application
 * Allow the users to add a marker on the map to identify their current location
 * Allow the users to reset their password, via email, if they forget their password
 
+## Limitations
+Throughout the development of this application there were some limitations. The aim was to create an application that allowed users to login and document their day to day activities in relation to an exercise/activity they were doing and log their movements. The application does allow for the majority of these features however we were unable to include the option to document the movements of the user using the background geolocation function in ionic. This issue will be dealt with in the near future but for now it remains an unavailable option for the user. 
 
+## Known Bugs and Issues
+Having previously worked with both ionic 1 & 2 in the past we were aware of some of the shortcomings of using ionic. The developers of ionic have tried to address some of these issues but there is still a lot of room for improvement. The main issue we encountered was an error message stating "ionic core native" was missing. This caused some serious frustration given that we knew it was present within the application. This issue was resolved eventually by removing the plugin in question and removing ionic native core and then reinstalling them again. Another issue with ionic was the release of the new command line interface which resulted in new updated commands such as "ionic plugin add corodva-plugin-geolocation" which has now been updated to "ionic cordova plugin add corodva-plugin-geolocation". When using github to save work on the project we found that each time we cloned the project we had to install the dependencies for the project even though we had used commands such as " npm install @ionic-native/geolocation --save" which should have eliminated the need to install them each time.
+
+## Recommendations for Future Development
+I would encourage both new and experienced developers to give ionic a try. There are still a lot of issues that will most likely be dealt with with future releases but it is a good learning tool and the installation and setup is quite an easy process. 
+
+## Conclusions
+Building this application with ionic was a nice project to work on but it did cause some frustration. We wanted to create an app that could track and log user movements and store them in the database but we were unable to succeed 100%. Working with github and collaborating with our supervisor was a new experience for us in relation to a software development environment but it was one we both enjoyed and look forward too future collaborations.
 
 
 
