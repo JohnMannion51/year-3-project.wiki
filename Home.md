@@ -67,13 +67,13 @@ The following features are included in the application
 * Allow the users to reset their password, via email, if they forget their password
 ## Screenshots
 ### Log-in/Sign-up
-![Screen 1](year-3-project/src/assets/img/screenShot1.PNG)
+![Screen 1](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot1.PNG)
 ### Data Entry & Storage
-![Screen 2](year-3-project/src/assets/img/screenShot2.PNG)
+![Screen 2](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot2.PNG)
 ### Map Location & Marker
-![Screen 3](year-3-project/src/assets/img/screenShot3.PNG)
+![Screen 3](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot3.PNG)
 ### Password Reset & Logout
-![Screen 4](year-3-project/src/assets/img/screenShot4.PNG)
+![Screen 4](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot4.PNG)
 
 ## Limitations
 Throughout the development of this application there were some limitations. The aim was to create an application that allowed users to login and document their day to day activities in relation to an exercise/activity they were doing and log their movements. The application does allow for the majority of these features however we were unable to include the option to document the movements of the user using the background geolocation function in ionic. This issue will be dealt with in the near future but for now it remains an unavailable option for the user. 
