@@ -1,11 +1,11 @@
-# Professional Practices in IT
+# Professional Practice in IT
 ## Year 3 Project Fit-App
 ### John Mannion G00340314                                                                                                  
 ### Ray Mannion G00340315
 ### Project supervisor: Martin Kenirons
 
 ## Introduction
-In this repository you will find a project that we decided to build as a 3rd year project for our module professional practices in IT. We choose to work together as the module was to be treated as a real world scenario within the IT industry. This involved a lot of collaboration between us and we had regular meetings, when necessary, with our project supervisor Martin Kenirons. We decided to create a fitness tracker app for our project. The technology we choose to use was ionic 3. This is a relatively new method to create progressive web applications [(PWA)](https://ionicframework.com/). This new design approach allows applications to be created on your PC and viewed in your web browser in the form of android, ios & windows platforms. The application will allow multiple users to connect to a database [(Firebase)](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE) and create their own account. The user must provide a username (email address) and a password (more than 6 characters). The user will then have access to their own diary where they can log details such as:
+In this repository you will find a project that we decided to build as a 3rd year project for our module professional practice in IT. We choose to work together as the module was to be treated as a real world scenario within the IT industry. This involved a lot of collaboration between us and we had regular meetings, when necessary, with our project supervisor Martin Kenirons. We decided to create a fitness tracker app for our project. The technology we choose to use was ionic 3. This is a relatively new method to create progressive web applications [(PWA)](https://ionicframework.com/). This new design approach allows applications to be created on your PC and viewed in your web browser in the form of android, ios & windows platforms. The application will allow multiple users to connect to a database [(Firebase)](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE) and create their own account. The user must provide a username (email address) and a password (more than 6 characters). The user will then have access to their own diary where they can log details such as:
 * Date
 * Activity
 * Duration
@@ -43,6 +43,9 @@ NPM is a package manager for Node.js packages, or modules that hosts thousands o
 ### Firebase Database
 Firebase provides a realtime database and backend as a service. The service provides application developers an API that allows application data to be synchronized across clients and on Firebase's cloud. The company provides client libraries 
 that enable integration with Android, iOS, JavaScript, Java, Objective-C, swift and Node.js applications. The database is also accessible through a REST API and bindings for several JavaScript frameworks such as AngularJS, React, Ember.js and Backbone.js. The REST API uses the Server-Sent Events protocol, which is an API for creating HTTP connections for receiving push notifications from a server. Developers using the realtime database can secure their data by using the company's server-side-enforced security rules. Cloud Firestore which is Firebase's next generation of the Realtime Database was released for beta use.
+
+## Implementation
+We started our project by updating our current version of ionic to the latest version (Ionic 3) and did the same for our current version of Nodejs. We then created a new repository on github and added our supervisor as a collaborator on the project. Once we had decided on the main goals/aims of the project we began coding the app. We created a user login page to take in user details and then we implemented each user with an individual todo list. We then linked our app to our database (firebase) using the firebase API. Once this was working we focused on creating a map page that would allow users to track their location. This was achieved using the google maps API and injection background geolocation into our app. The tracker system proved very difficult to get working correctly i.e. track user movements and log details into the database. 
 
 ## Running The Application
 ### To run on your computer
@@ -88,13 +91,13 @@ I would encourage both new and experienced developers to give ionic a try. There
 Building this application with ionic was a nice project to work on but it did cause some frustration. We wanted to create an app that could track and log user movements and store them in the database but we were unable to succeed 100%. Working with github and collaborating with our supervisor was a new experience for us in relation to a software development environment but it was one we both enjoyed and look forward too future collaborations.
 
 ## Useful Resources
-#### [Install ionic](https://ionicframework.com/docs/intro/installation/)
-#### [NodeJs](https://nodejs.org/en/)
-#### [Firebase](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE)
-#### [Visual Studio Code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
-#### [Ionic Tutorial](https://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
-#### [Map Tutorial](https://www.djamware.com/post/58f4da2080aca7414e78a638/step-by-step-tutorial-of-ionic-3-angular-4-and-google-maps-directions-service)
-#### [Firebase Tutorial](https://www.djamware.com/post/5a629d9880aca7059c142976/build-ionic-3-angular-5-and-firebase-simple-chat-app)
+### [Install ionic](https://ionicframework.com/docs/intro/installation/)
+### [NodeJs](https://nodejs.org/en/)
+### [Firebase](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE)
+### [Visual Studio Code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
+### [Ionic Tutorial](https://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
+### [Map Tutorial](https://www.djamware.com/post/58f4da2080aca7414e78a638/step-by-step-tutorial-of-ionic-3-angular-4-and-google-maps-directions-service)
+### [Firebase Tutorial](https://www.djamware.com/post/5a629d9880aca7059c142976/build-ionic-3-angular-5-and-firebase-simple-chat-app)
 
 
 
