@@ -65,6 +65,11 @@ The following features are included in the application
 * Allow the users to locate their position using longitude & latitude coordinates
 * Allow the users to add a marker on the map to identify their current location
 * Allow the users to reset their password, via email, if they forget their password
+## Screenshots
+
+
+
+
 
 ## Limitations
 Throughout the development of this application there were some limitations. The aim was to create an application that allowed users to login and document their day to day activities in relation to an exercise/activity they were doing and log their movements. The application does allow for the majority of these features however we were unable to include the option to document the movements of the user using the background geolocation function in ionic. This issue will be dealt with in the near future but for now it remains an unavailable option for the user. 
