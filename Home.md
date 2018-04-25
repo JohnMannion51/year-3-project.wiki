@@ -78,6 +78,14 @@ I would encourage both new and experienced developers to give ionic a try. There
 ## Conclusions
 Building this application with ionic was a nice project to work on but it did cause some frustration. We wanted to create an app that could track and log user movements and store them in the database but we were unable to succeed 100%. Working with github and collaborating with our supervisor was a new experience for us in relation to a software development environment but it was one we both enjoyed and look forward too future collaborations.
 
+## Useful Resources
+[Ionic]((https://ionicframework.com/docs/intro/installation/))
+[Installation](https://ionicframework.com/docs/intro/installation/)
+[NodeJs](https://nodejs.org/en/)
+[Firebase](https://firebase.google.com/?gclid=EAIaIQobChMIr4PYua3T2gIV7LDtCh2JGwUxEAAYASAAEgL4ivD_BwE)
+[Visual Studio Code](https://www.visualstudio.com/xamarin/?metia_source=search&metia_campaign=evergreen&metia_adgroup=a&metia_ad=1&gclid=EAIaIQobChMIweuP4LLT2gIVqbXtCh3M9gLDEAAYASAAEgJ_ovD_BwE)
+
+
 
 
 
