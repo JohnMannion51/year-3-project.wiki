@@ -98,7 +98,7 @@ Building this application with ionic was a nice project to work on but it did ca
 ### [Ionic Tutorial](https://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
 ### [Map Tutorial](https://www.djamware.com/post/58f4da2080aca7414e78a638/step-by-step-tutorial-of-ionic-3-angular-4-and-google-maps-directions-service)
 ### [Firebase Tutorial](https://www.djamware.com/post/5a629d9880aca7059c142976/build-ionic-3-angular-5-and-firebase-simple-chat-app)
-
+### [Instruction Video](https://youtu.be/KfL87K3usFQ)
 
 
 
