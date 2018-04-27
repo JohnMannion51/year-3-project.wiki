@@ -77,6 +77,7 @@ The following features are included in the application
 ![Screen 3](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot3.PNG)
 ### Password Reset & Logout
 ![Screen 4](https://github.com/JohnMannion51/year-3-project/blob/master/src/assets/img/screenShot4.PNG)
+### [Instructional Video](https://youtu.be/KfL87K3usFQ)
 
 ## Limitations
 Throughout the development of this application there were some limitations. The aim was to create an application that allowed users to login and document their day to day activities in relation to an exercise/activity they were doing and log their movements. The application does allow for the majority of these features however we were unable to include the option to document the movements of the user using the background geolocation function in ionic. This issue will be dealt with in the near future but for now it remains an unavailable option for the user. 
@@ -92,7 +93,6 @@ Having previously worked with both ionic 1 & 2 in the past we were aware of some
 ### [Ionic Tutorial](https://www.joshmorony.com/build-a-todo-app-from-scratch-with-ionic-2-video-tutorial/)
 ### [Map Tutorial](https://www.djamware.com/post/58f4da2080aca7414e78a638/step-by-step-tutorial-of-ionic-3-angular-4-and-google-maps-directions-service)
 ### [Firebase Tutorial](https://www.djamware.com/post/5a629d9880aca7059c142976/build-ionic-3-angular-5-and-firebase-simple-chat-app)
-### [Instruction Video](https://youtu.be/KfL87K3usFQ)
 
 ## Recommendations for Future Development
 I would encourage both new and experienced developers to give ionic a try. There are still a lot of issues that will most likely be dealt with with future releases but it is a good learning tool and the installation and setup is quite an easy process. 
